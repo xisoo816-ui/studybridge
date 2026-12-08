@@ -66,6 +66,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--s);outline-offset:2
 .notfound p{color:var(--sl);margin-bottom:20px;}
 .sj-tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px;}
 .sj-tag{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:var(--m);color:var(--sd);font-size:13.5px;font-weight:700;}
+.kw-group{margin:14px 0;}
+.kw-label{display:block;font-size:12.5px;font-weight:800;color:var(--sl);margin-bottom:7px;}
+.kw-tags{display:flex;flex-wrap:wrap;gap:7px;}
+.kw-tag{display:inline-flex;align-items:center;font-size:13px;font-weight:700;padding:7px 13px;border-radius:999px;background:var(--m);color:var(--sd);text-decoration:none;}
+a.kw-tag:hover{background:var(--s);color:#fff;}
 .sib-pills{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;}
 .sib-pill{padding:7px 14px;border-radius:999px;border:1.5px solid var(--l);font-size:13.5px;font-weight:600;color:var(--i);}
 .sib-pill:hover{border-color:var(--s);color:var(--s);}
@@ -168,6 +173,8 @@ var LV_CONTENT = {
       '수학: 연산 정확도와 속도, 문장제 해결력 훈련',
       '국어: 짧은 글 요약부터 비문학·문학 독해력까지 학년별 로드맵',
       '영어: 파닉스부터 기초 독해·회화까지 자연스러운 노출',
+      '사회: 지도·그래프 읽기부터 사회 현상에 대한 흥미와 기초 개념 쌓기',
+      '과학: 관찰·실험 중심으로 흥미를 붙이며 기초 개념 이해',
       '학습 루틴: 짧은 시간이라도 꾸준히 이어가는 습관 설계'
     ]
   },
@@ -178,6 +185,8 @@ var LV_CONTENT = {
       '수학: 대수·기하 개념 정리, 내신 기출 분석 기반 문제풀이',
       '영어: 문법 체계화, 내신 교과서 완벽 분석, 듣기·쓰기 병행',
       '국어: 문학·비문학 독해 전략, 서술형 대비',
+      '사회: 지리·역사·일반사회 단원별 개념 정리와 내신 기출 분석',
+      '과학: 물리·화학·생명·지구과학 단원별 개념 정리, 실험·탐구 서술형 대비',
       '첫 시험 대비: 자유학기 이후 첫 지필고사 형식 적응'
     ]
   },
@@ -188,6 +197,8 @@ var LV_CONTENT = {
       '수학: 개념 정리부터 수능 킬러 문항까지 단계별 전략',
       '영어: 어법·빈칸·순서 등 고난도 유형 공략, EBS 연계 학습',
       '국어: 비문학 독해 전략, 내신 서술형 대비',
+      '사회: 통합사회·탐구영역 개념 정리와 기출 분석, 수능 연계 학습',
+      '과학: 통합과학부터 물리·화학·생명·지구과학 개념 및 고난도 문항까지',
       '내신·수능 병행: 학교 시험 일정에 맞춘 맞춤 학습 플랜'
     ]
   }
@@ -252,10 +263,23 @@ function esc(s){
   lc.points.forEach(function(pt){ html += '<li>' + pt + '</li>'; });
   html += '</ul>';
 
-  html += '<h2>' + esc(shortN) + ' 과목별 과외</h2>';
-  html += '<div class="sj-tags">' + subjects.map(function(sj){
-    return '<span class="sj-tag">' + esc(shortN) + ' ' + esc(sj) + '과외</span>';
-  }).join('') + '</div>';
+  var gu = region ? region.slice(region.indexOf(' ') + 1) : '';
+  var lvTag = { '초등학교':'초등과외', '중학교':'중등과외', '고등학교':'고등과외' }[lv] || '내신과외';
+
+  html += '<h2>' + esc(shortN) + ' 관련 검색 키워드</h2>';
+  html += '<div class="kw-group"><span class="kw-label">과목별</span><div class="kw-tags">' + subjects.map(function(sj){
+    return '<span class="kw-tag">' + esc(shortN) + ' ' + esc(sj) + '과외</span>';
+  }).join('') + '</div></div>';
+  html += '<div class="kw-group"><span class="kw-label">학년별</span><div class="kw-tags">' +
+    '<span class="kw-tag">' + esc(shortN) + ' ' + esc(lvTag) + '</span>' +
+    '<span class="kw-tag">' + esc(shortN) + ' 내신과외</span></div></div>';
+  html += '<div class="kw-group"><span class="kw-label">이런 조건으로도 많이 찾아요</span><div class="kw-tags">' +
+    '<span class="kw-tag">' + esc(shortN) + ' 과외 비용</span>' +
+    '<span class="kw-tag">' + esc(shortN) + ' 학원 대신 과외</span>' +
+    '<span class="kw-tag">' + esc(shortN) + ' 과외 추천</span></div></div>';
+  if (gu) {
+    html += '<div class="kw-group"><span class="kw-label">동네별</span><div class="kw-tags"><span class="kw-tag">' + esc(gu) + ' 과외</span></div></div>';
+  }
 
   html += '<div class="ib"><p><strong>스터디브릿지</strong>는 ' + esc(shortR) + ' ' + esc(name) + ' 학생에게 맞춘 1:1 방문·화상 수업을 제공합니다. 상담은 무료입니다.</p></div>';
 
