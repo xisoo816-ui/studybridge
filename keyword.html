@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="pageTitle">과외 안내 | 스터디브릿지</title>
+<meta id="metaDesc" name="description" content="학년·과목별 맞춤 과외 안내를 확인하세요.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233457B2'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial Black,Arial' font-weight='900' font-size='13' fill='white'%3ESB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--s:#3457B2;--sd:#1F3A8F;--h:#1A2B52;--m:#EAF2FF;--p:#FFFCF7;--i:#33405A;--sl:#707E97;--l:#E6E9F2;--fd:'Jua','Noto Sans KR',sans-serif;--fb:'Noto Sans KR',-apple-system,sans-serif;}
+*{box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{margin:0;background:var(--p);color:var(--i);font-family:var(--fb);font-size:16px;line-height:1.8;-webkit-font-smoothing:antialiased;word-break:keep-all;padding-bottom:58px;}
+h1,h2,h3,h4{font-family:var(--fd);color:var(--h);line-height:1.35;margin:0;}p{margin:0;}a{color:inherit;text-decoration:none;}ul,ol{margin:0;padding:0;list-style:none;}button{font-family:inherit;cursor:pointer;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--s);outline-offset:2px;border-radius:4px;}
+.ctr{width:100%;max-width:1140px;margin:0 auto;padding:0 24px;}
+.wr{max-width:760px;margin:0 auto;padding:0 24px;}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 22px;border-radius:999px;font-size:14.5px;font-weight:700;transition:all .2s;border:2px solid transparent;}
+.bp{background:var(--s);color:#fff;border-color:var(--s);}.bp:hover{background:var(--sd);}
+.top{background:var(--h);color:rgba(255,255,255,.88);text-align:center;font-size:13px;padding:8px 16px;}
+.top a{color:#7BB3FF;text-decoration:underline;}
+.nav{position:sticky;top:0;z-index:1000;background:#fff;border-bottom:1px solid var(--l);box-shadow:0 2px 12px rgba(52,87,178,.06);}
+.ni{display:flex;align-items:center;gap:20px;height:60px;}
+.logo{font-family:var(--fd);font-size:19px;font-weight:700;color:var(--h);display:flex;align-items:center;gap:7px;}
+.logo i{display:inline-block;width:22px;height:22px;background:var(--s);border-radius:5px;}
+.nls{display:flex;gap:2px;margin-left:10px;}
+.nl{padding:7px 13px;border-radius:8px;font-size:14px;font-weight:500;color:var(--sl);white-space:nowrap;}
+.nl:hover{color:var(--s);background:var(--m);}
+.nc{margin-left:auto;display:flex;align-items:center;gap:10px;}
+.ph{font-size:14px;font-weight:700;color:var(--h);}
+.tg{display:none;background:none;border:none;padding:8px;}
+.tg span{display:block;width:22px;height:2px;background:var(--h);border-radius:2px;box-shadow:0 6px 0 var(--h),0 12px 0 var(--h);}
+.mp{display:none;flex-direction:column;gap:4px;padding:12px 16px 16px;border-top:1px solid var(--l);}
+.mp a{padding:10px 12px;border-radius:8px;font-size:15px;color:var(--i);}
+.mp.on{display:flex;}
+@media(max-width:900px){.nls,.ph{display:none;}.tg{display:block;}}
+.hero{background:linear-gradient(135deg,#1A2B52 0%,#3457B2 100%);padding:52px 0 40px;color:#fff;}
+.ey{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:rgba(255,255,255,.85);background:rgba(255,255,255,.14);padding:6px 14px;border-radius:999px;margin-bottom:16px;}
+.hero h1{font-size:clamp(22px,4vw,32px);color:#fff;margin-bottom:10px;}
+.hero p{font-size:15px;color:rgba(255,255,255,.82);}
+.bs{padding:44px 0 80px;}
+.bs h2{font-size:clamp(19px,2.5vw,22px);margin:36px 0 12px;padding-top:8px;border-top:2px solid var(--m);}
+.bs h4{font-size:15.5px;margin:22px 0 8px;}
+.bs p{margin-bottom:14px;}
+.bs ul{margin:10px 0 16px;padding-left:20px;list-style:disc;}
+.bs li{margin-bottom:7px;}
+.bs strong{color:var(--h);}
+.bc{font-size:13px;color:var(--sl);margin-bottom:24px;}
+.bc a{color:var(--s);}
+.bc span{margin:0 6px;}
+.tb{width:100%;border-collapse:collapse;margin:16px 0;font-size:14.5px;}
+.tb th{background:var(--h);color:#fff;padding:11px 14px;text-align:left;font-weight:700;}
+.tb td{padding:10px 14px;border-bottom:1px solid var(--l);}
+.tb tr:last-child td{border-bottom:none;}
+.tb tr:nth-child(even) td{background:#f8f9fd;}
+.ib{background:var(--m);border-left:4px solid var(--s);border-radius:0 10px 10px 0;padding:16px 20px;margin:20px 0;}
+.ib p{margin:0;font-size:15px;}
+.cb{background:linear-gradient(135deg,var(--h),var(--s));border-radius:18px;padding:36px 30px;text-align:center;color:#fff;margin:40px 0;}
+.cb h3{font-size:20px;color:#fff;margin-bottom:8px;}
+.cb p{color:rgba(255,255,255,.8);margin-bottom:20px;font-size:15px;}
+.cb a{display:inline-flex;align-items:center;justify-content:center;background:#fff;color:var(--s);border:2px solid #fff;font-size:16px;padding:13px 34px;border-radius:999px;font-weight:700;}
+.cb a:hover{background:var(--m);}
+.cb a.cta2{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6);margin-left:10px;}
+.cb a.cta2:hover{background:rgba(255,255,255,.12);}
+.rl{font-size:13.5px;color:var(--sl);margin-top:12px;}
+.rl a{color:var(--s);}
+.notfound{text-align:center;padding:70px 20px;}
+.notfound h2{font-size:20px;margin-bottom:12px;}
+.notfound p{color:var(--sl);margin-bottom:20px;}
+.sib-pills{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;}
+.sib-pill{padding:7px 14px;border-radius:999px;border:1.5px solid var(--l);font-size:13.5px;font-weight:600;color:var(--i);}
+.sib-pill:hover{border-color:var(--s);color:var(--s);}
+.ft{background:var(--h);color:rgba(255,255,255,.65);padding:38px 0 26px;font-size:13.5px;line-height:1.8;}
+.fl{font-family:var(--fd);font-size:18px;font-weight:700;color:#fff;margin-bottom:8px;}
+.fb{border-top:1px solid rgba(255,255,255,.1);margin-top:18px;padding-top:14px;font-size:12px;}
+.ab{position:fixed;bottom:0;left:0;right:0;z-index:900;display:flex;background:#fff;border-top:1px solid var(--l);box-shadow:0 -2px 10px rgba(0,0,0,.07);}
+.ai{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:9px 4px;font-size:11.5px;font-weight:600;color:var(--sl);border:none;background:none;cursor:pointer;text-decoration:none;}
+.ai svg{width:20px;height:20px;}
+.ai:hover{color:var(--s);background:var(--m);}
+.ap{background:var(--s);color:#fff;}
+.ap:hover{background:var(--sd);}
+</style>
+</head>
+<body>
+<div class="top" id="topBar" style="transition:opacity .35s">📞 전화 상담: <a href="tel:010-2039-4111">010-2039-4111</a> &nbsp;·&nbsp; 카카오톡 상담 가능 &nbsp;·&nbsp; 매일 10:00~20:00</div>
+<script>(function(){var m=['📞 전화 상담: <a href="tel:010-2039-4111">010-2039-4111</a> · 카카오톡 상담 가능 · 매일 10:00~20:00','🎓 누적 수업 12,000건 · 등록 검증 교사 4,000명 돌파','⭐ 학부모·학생 누적 후기 312건 등록되어 있습니다','🗺️ 전국 17개 시·도, 어디서나 방문·화상 과외 연결'];var el=document.getElementById('topBar'),i=0;if(el){setInterval(function(){i=(i+1)%m.length;el.style.opacity=0;setTimeout(function(){el.innerHTML=m[i];el.style.opacity=1;},350);},4000);}})();</script>
+<header class="nav"><div class="ctr ni">
+  <a href="index.html" class="logo"><i></i>스터디브릿지</a>
+  <nav class="nls">
+    <a class="nl" href="index.html#process">미팅 과정</a>
+    <a class="nl" href="index.html#pricing">수업 방식</a>
+    <a class="nl" href="schools.html">학교 찾기</a>
+    <a class="nl" href="gsd.html">검정고시</a>
+    <a class="nl" href="news.html">뉴스</a>
+  </nav>
+  <div class="nc"><a href="tel:010-2039-4111" class="ph">010-2039-4111</a><a href="index.html#apply" class="btn bp">무료 상담 신청</a></div>
+  <button class="tg" id="tg"><span></span></button>
+</div>
+<div class="mp" id="mp">
+  <a href="index.html#process">미팅 과정</a><a href="index.html#pricing">수업 방식</a><a href="schools.html">학교 찾기</a><a href="gsd.html">검정고시</a><a href="news.html">뉴스</a>
+  <a href="index.html#apply" class="btn bp" style="margin-top:10px;border-radius:10px;">무료 상담 신청</a>
+</div></header>
+
+<div id="pageBody"></div>
+
+<footer class="ft"><div class="ctr">
+  <div class="fl">스터디브릿지</div>
+  <p>전국 방문 과외 · 비대면 화상 과외 연결 서비스 · 무료 상담 운영 중</p>
+  <p>대표: 지수민 · 이메일: xisoo816@gmail.com · 전화: 010-2039-4111</p>
+  <div class="fb">© 2026 스터디브릿지. All rights reserved.</div>
+</div></footer>
+
+<div class="ab">
+  <a href="index.html" class="ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>홈</a>
+  <a href="news.html" class="ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>뉴스</a>
+  <a href="tel:010-2039-4111" class="ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.72A2 2 0 012 .98h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.83a16 16 0 006.29 6.29l1.21-1.21a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>전화</a>
+  <a href="index.html#apply" class="ai ap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>상담 신청</a>
+</div>
+<script>document.getElementById('tg').addEventListener('click',function(){document.getElementById('mp').classList.toggle('on');});</script>
+
+<script src="schools-data.js"></script>
+<script>
+var SIDO_SHORT = {'서울특별시':'서울','부산광역시':'부산','대구광역시':'대구','인천광역시':'인천','광주광역시':'광주','대전광역시':'대전','울산광역시':'울산','세종특별자치시':'세종','경기도':'경기','강원특별자치도':'강원','충청북도':'충북','충청남도':'충남','전북특별자치도':'전북','전라남도':'전남','경상북도':'경북','경상남도':'경남','제주특별자치도':'제주'};
+
+function shortName(name){
+  if (/초등학교$/.test(name)) return name.replace(/초등학교$/, '초');
+  if (/중학교$/.test(name)) return name.replace(/중학교$/, '중');
+  if (/고등학교$/.test(name)) return name.replace(/고등학교$/, '고');
+  return name;
+}
+function shortRegion(region){
+  var sp = region.indexOf(' ');
+  if (sp === -1) return region;
+  var sido = region.slice(0, sp), rest = region.slice(sp + 1);
+  return (SIDO_SHORT[sido] || sido) + ' ' + rest;
+}
+function esc(s){
+  var d = document.createElement('div');
+  d.textContent = s || '';
+  return d.innerHTML;
+}
+
+var LV_CONTENT = {
+  '초등학교': {
+    lead: '초등학교 시기는 연산·독해 등 모든 과목의 기초 학습 습관을 잡는 가장 중요한 구간입니다. 진도보다 학습 태도와 집중 습관을 먼저 잡아주는 선생님을 만나는 것이 핵심입니다.',
+    points: ['수학: 연산 정확도와 속도, 문장제 해결력 훈련', '국어: 짧은 글 요약부터 비문학·문학 독해력까지 학년별 로드맵', '영어: 파닉스부터 기초 독해·회화까지 자연스러운 노출', '사회: 지도·그래프 읽기부터 사회 현상에 대한 흥미와 기초 개념 쌓기', '과학: 관찰·실험 중심으로 흥미를 붙이며 기초 개념 이해', '학습 루틴: 짧은 시간이라도 꾸준히 이어가는 습관 설계']
+  },
+  '중학교': {
+    lead: '중학교부터는 본격적인 지필고사와 내신 등급이 시작됩니다. 학원 진도를 따라가되, 학원에서 다루지 못하는 개인 취약 단원을 1:1로 빠르게 보완하는 것이 중요합니다.',
+    points: ['수학: 대수·기하 개념 정리, 내신 기출 분석 기반 문제풀이', '영어: 문법 체계화, 내신 교과서 완벽 분석, 듣기·쓰기 병행', '국어: 문학·비문학 독해 전략, 서술형 대비', '사회: 지리·역사·일반사회 단원별 개념 정리와 내신 기출 분석', '과학: 물리·화학·생명·지구과학 단원별 개념 정리, 실험·탐구 서술형 대비', '첫 시험 대비: 자유학기 이후 첫 지필고사 형식 적응']
+  },
+  '고등학교': {
+    lead: '고등학교는 내신 등급 관리와 수능 대비를 함께 준비해야 하는 시기입니다. 학교별 기출 경향을 아는 선생님과 함께 취약 과목부터 확실히 잡는 것이 중요합니다.',
+    points: ['수학: 개념 정리부터 수능 킬러 문항까지 단계별 전략', '영어: 어법·빈칸·순서 등 고난도 유형 공략, EBS 연계 학습', '국어: 비문학 독해 전략, 내신 서술형 대비', '사회: 통합사회·탐구영역 개념 정리와 기출 분석, 수능 연계 학습', '과학: 통합과학부터 물리·화학·생명·지구과학 개념 및 고난도 문항까지', '내신·수능 병행: 학교 시험 일정에 맞춘 맞춤 학습 플랜']
+  }
+};
+
+var GRADE_BANDS = {
+  '초등학교': ['저학년(1~2학년)', '중학년(3~4학년)', '고학년(5~6학년)'],
+  '중학교': ['1학년', '2학년', '3학년'],
+  '고등학교': ['1학년', '2학년', '3학년·재수생']
+};
+
+var SUBJECT_INTRO = {
+  '국어': '국어는 "읽기는 읽는데 답이 갈리는" 과목입니다. 내신은 수업에서 다룬 작품과 지문을 얼마나 정확히 정리했는지를, 수능형 문제는 처음 보는 글을 시간 안에 읽어내는지를 봅니다. 두 가지는 준비 방법이 달라서 따로 잡아야 합니다.',
+  '영어': '영어는 어휘·문법 같은 기본기와, 처음 보는 지문을 빠르게 해석하는 실전 능력을 함께 요구하는 과목입니다. 내신 서술형과 독해 실력은 접근법이 달라 두 가지를 균형 있게 준비해야 합니다.',
+  '수학': '수학은 개념을 이해했는지 확인하는 내신 문제와, 처음 보는 조건을 해석해야 하는 응용 문제가 함께 출제됩니다. 단원별 개념 정리와 기출 문제 풀이를 병행하는 것이 중요합니다.',
+  '사회': '사회는 암기할 내용이 많아 보이지만, 핵심 개념과 흐름을 이해하면 오히려 수월해지는 과목입니다. 단원별 핵심 개념을 정리하고 기출 유형에 익숙해지는 연습이 필요합니다.',
+  '과학': '과학은 원리를 이해하는 것과 실험·탐구형 문제를 푸는 능력을 함께 요구하는 과목입니다. 개념 정리와 문제 적용 연습을 함께 진행하는 것이 중요합니다.'
+};
+
+var SUBJECT_GRADE_CONTENT = {
+  '국어': {
+    '초등학교': ['그림책·짧은 글 읽기로 독서 습관부터 잡고 받아쓰기·어휘력을 함께 다집니다.', '글의 중심 문장을 찾고 짧게 요약하는 연습으로 독해력 기초를 세웁니다.', '비문학·문학 지문을 번갈아 읽으며 중학교 국어에 필요한 독해 체력을 키웁니다.'],
+    '중학교': ['자유학년 기간 동안 다양한 글을 접하며 읽기에 대한 거부감을 줄입니다.', '작품별 핵심 내용과 서술형 문제 유형을 정리하며 본격적인 내신 대비를 시작합니다.', '비문학 독해 훈련을 늘리고 고등 국어에서 요구하는 글 구조 파악 연습을 병행합니다.'],
+    '고등학교': ['공통 국어(문학·독서·문법)를 한꺼번에 만나며 길어진 지문과 까다로운 선지에 적응합니다.', '선택 과목이 시작되며 작품별 갈래·화자·표현을 정리하는 습관이 필요해집니다.', '내신과 수능을 함께 준비하며 비문학은 매일 일정 분량, 문학은 낯선 작품 독해 연습을 반복합니다.']
+  },
+  '영어': {
+    '초등학교': ['알파벳과 파닉스로 시작해 영어 소리에 자연스럽게 익숙해집니다.', '기초 문법과 짧은 문장 독해, 간단한 회화 표현을 함께 늘려갑니다.', '중학교 영어를 대비해 독해 지문 길이와 듣기 분량을 조금씩 늘립니다.'],
+    '중학교': ['자유학년 동안 어휘·문법의 기본 뼈대를 다시 점검하고 빈틈을 메웁니다.', '교과서 본문을 완벽히 분석하고 서술형·듣기 평가를 함께 준비합니다.', '고등 영어를 대비해 독해량을 늘리고 어법 문제 유형에 조금씩 노출됩니다.'],
+    '고등학교': ['공통 영어로 전환되며 어휘·문법 기본기를 다시 점검하는 시기입니다.', '지문 길이와 난이도가 올라가며 어법·빈칸 문제 비중이 커집니다.', '어법·빈칸·순서 등 고난도 유형을 집중 공략하고 EBS 연계 학습을 병행합니다.']
+  },
+  '수학': {
+    '초등학교': ['연산의 정확도와 속도를 먼저 잡아 수학에 대한 자신감을 키웁니다.', '문장제 문제를 스스로 해석하고 풀어내는 힘을 기릅니다.', '분수·도형 등 중학교 수학 기초 개념을 미리 다져둡니다.'],
+    '중학교': ['자유학년 동안 초등 과정에서 생긴 개념 공백을 점검하고 메웁니다.', '대수·기하 개념을 정리하고 내신 기출 문제로 적용력을 키웁니다.', '고등 수학과 연결되는 단원을 선행하며 내신 대비를 병행합니다.'],
+    '고등학교': ['공통수학에서 생기기 쉬운 개념 공백을 빠르게 점검하고 메웁니다.', '선택 과목이 나뉘기 시작하며 심화 문제풀이 비중이 늘어납니다.', '수능 기출을 분석하고 취약 단원을 집중적으로 보완합니다.']
+  },
+  '사회': {
+    '초등학교': ['지도·그래프를 읽는 법부터 익히며 사회 현상에 흥미를 붙입니다.', '우리 동네·지역 단원을 중심으로 배경지식을 넓혀갑니다.', '역사 입문 단원을 다루며 중학교 사회 학습을 준비합니다.'],
+    '중학교': ['자유학년 동안 사회 현상에 대한 흥미를 붙이는 데 집중합니다.', '지리·역사 단원을 정리하며 본격적인 내신 대비를 시작합니다.', '일반사회·역사 심화 내용을 정리하고 고등 사회를 준비합니다.'],
+    '고등학교': ['통합사회의 폭넓은 개념을 단원별로 정리합니다.', '선택 탐구 과목이 시작되며 과목별 핵심 개념을 심화합니다.', '탐구영역 기출을 분석하고 수능 연계 학습을 진행합니다.']
+  },
+  '과학': {
+    '초등학교': ['관찰 중심 활동으로 과학에 대한 흥미를 먼저 키웁니다.', '간단한 실험을 통해 기초 개념을 몸으로 익힙니다.', '중학교 과학을 대비해 핵심 개념을 미리 정리합니다.'],
+    '중학교': ['자유학년 동안 실험·탐구 활동으로 과학에 대한 흥미를 유도합니다.', '물리·화학 단원 개념을 정리하고 내신 대비를 시작합니다.', '생명·지구과학을 포함한 전 영역을 정리하며 고등 과학을 준비합니다.'],
+    '고등학교': ['통합과학의 폭넓은 개념을 단원별로 정리합니다.', '물리·화학·생명·지구과학 중 선택 과목을 심화 학습합니다.', '탐구영역 기출 분석과 실전 문제풀이를 집중적으로 진행합니다.']
+  }
+};
+
+var PRICE_HTML = '<div style="overflow-x:auto"><table class="tb"><thead><tr><th>방문 수업</th><th>초등</th><th>중등</th><th>고1·2</th><th>고3</th></tr></thead><tbody>' +
+  '<tr><td>주1회·1시간</td><td>128,000원</td><td>148,000원</td><td>168,000원</td><td>188,000원</td></tr>' +
+  '<tr><td>주2회·1시간</td><td>256,000원</td><td>296,000원</td><td>336,000원</td><td>376,000원</td></tr>' +
+  '<tr><td>주2회·1시간 30분</td><td>384,000원</td><td>444,000원</td><td>504,000원</td><td>564,000원</td></tr>' +
+  '<tr><td>주2회·2시간</td><td>512,000원</td><td>592,000원</td><td>672,000원</td><td>752,000원</td></tr>' +
+'</tbody></table></div>' +
+'<div style="overflow-x:auto"><table class="tb"><thead><tr><th>화상 수업</th><th>초등</th><th>중등</th><th>고1·2</th><th>고3</th></tr></thead><tbody>' +
+  '<tr><td>주1회·1시간</td><td>118,000원</td><td>134,000원</td><td>154,000원</td><td>164,000원</td></tr>' +
+  '<tr><td>주2회·1시간</td><td>236,000원</td><td>268,000원</td><td>308,000원</td><td>328,000원</td></tr>' +
+  '<tr><td>주2회·1시간 30분</td><td>354,000원</td><td>402,000원</td><td>462,000원</td><td>492,000원</td></tr>' +
+  '<tr><td>주2회·2시간</td><td>472,000원</td><td>536,000원</td><td>616,000원</td><td>656,000원</td></tr>' +
+'</tbody></table></div>';
+
+(function(){
+  var qs = new URLSearchParams(location.search);
+  var kind = qs.get('kind') || '';
+  var scope = qs.get('scope') || '';
+  var subject = qs.get('subject') || '';
+  var lv = qs.get('lv') || '';
+  var name = qs.get('name') || '';
+  var region = qs.get('r') || '';
+  var gu = qs.get('gu') || '';
+  var city = qs.get('city') || '';
+  var dong = qs.get('dong') || '';
+  var back = qs.get('back') || '';
+  var body = document.getElementById('pageBody');
+
+  var isSchool = scope === 'school';
+  var place = isSchool ? shortName(name) : city;
+  var areaLabel = isSchool ? (region ? shortRegion(region) : '') : city;
+  var valid = kind && scope && (isSchool ? (name && region) : city);
+
+  if (!valid) {
+    body.innerHTML = '<div class="bs"><div class="wr"><div class="notfound">' +
+      '<h2>페이지를 찾을 수 없어요</h2><p>다시 시도해주세요.</p>' +
+      '<a href="index.html" class="btn bp">홈으로 돌아가기</a></div></div></div>';
+    return;
+  }
+
+  function ctaBlock(){
+    return '<div class="cb"><h3>' + esc(place) + ' 과외, 무료 상담부터 시작하세요</h3><p>학년과 과목만 알려주시면<br>24시간 안에 맞는 선생님을 추천해 드립니다.</p><a href="tel:010-2039-4111">📞 010-2039-4111 상담신청</a><a class="cta2" href="index.html#apply">무료 체험 신청하기</a></div>';
+  }
+
+  var pageTitle = '', eyebrow = '', content = '';
+
+  if (kind === 'subject') {
+    pageTitle = place + ' ' + subject + '과외';
+    content += '<p>' + (SUBJECT_INTRO[subject] || '') + '</p>';
+    var lvList = isSchool ? [lv] : ['초등학교', '중학교', '고등학교'];
+    lvList.forEach(function(lvk){
+      if (!LV_CONTENT[lvk]) return;
+      var bands = GRADE_BANDS[lvk], texts = SUBJECT_GRADE_CONTENT[subject][lvk];
+      content += '<h4>' + esc(lvk) + ' ' + esc(subject) + ', 학년별로 이렇게 봅니다</h4><ul>';
+      for (var i = 0; i < bands.length; i++) {
+        content += '<li><strong>' + esc(bands[i]) + '</strong> — ' + texts[i] + '</li>';
+      }
+      content += '</ul>';
+    });
+    eyebrow = '📚 과목별 안내';
+  } else if (kind === 'level') {
+    if (lv === '내신') {
+      pageTitle = place + ' 내신과외';
+      content += '<p>학년에 따라 내신 준비 방법이 달라집니다. 아래에서 자녀 학년에 맞는 단계를 확인해보세요.</p>';
+      ['초등학교', '중학교', '고등학교'].forEach(function(lvk){
+        content += '<h4>' + esc(lvk) + '</h4><p>' + LV_CONTENT[lvk].lead + '</p>';
+      });
+    } else {
+      var lc = LV_CONTENT[lv];
+      pageTitle = place + ' ' + lv.replace('학교', '') + '과외';
+      content += '<p>' + (lc ? lc.lead : '') + '</p>';
+      if (lc) content += '<ul>' + lc.points.map(function(pt){ return '<li>' + pt + '</li>'; }).join('') + '</ul>';
+    }
+    eyebrow = '🎒 학년별 안내';
+  } else if (kind === 'cost') {
+    pageTitle = place + ' 과외 비용';
+    content += '<p>스터디브릿지는 <strong>전국 동일 정가제</strong>로 운영됩니다. ' + esc(place) + '도 동일한 기준이 적용되며, 정확한 견적은 무료 상담으로 안내해 드립니다.</p>';
+    content += PRICE_HTML;
+    eyebrow = '💰 비용 안내';
+  } else if (kind === 'alt') {
+    pageTitle = place + ' 학원 대신 과외';
+    content += '<p>여러 학생을 한 번에 가르치는 학원과 달리, 과외는 아이의 취약 단원과 학습 속도에 맞춰 수업 내용을 그때그때 조정할 수 있습니다. 학원 진도를 따라가기 버거운 학생, 특정 단원만 집중 보완이 필요한 학생에게 특히 효과적입니다.</p>';
+    content += '<p>스터디브릿지는 학원과 병행하거나, 학원 대신 전면적으로 1:1 수업을 받는 두 가지 방식 모두 지원합니다.</p>';
+    eyebrow = '🔁 학원 대신 과외';
+  } else if (kind === 'recommend') {
+    pageTitle = place + ' 과외 추천';
+    content += '<p>스터디브릿지는 상담 시 전달해주신 학년·과목·학습 목표를 바탕으로 맞는 선생님을 연결해 드립니다. 실제 학부모·학생 후기를 먼저 확인해보시는 것도 좋은 방법입니다.</p>';
+    content += '<p class="rl"><a href="reviews.html">실제 후기 보러 가기 →</a></p>';
+    eyebrow = '⭐ 과외 추천';
+  } else if (kind === 'neighborhood') {
+    var dongLabel = isSchool ? gu : dong;
+    pageTitle = dongLabel + ' 과외';
+    eyebrow = '📍 동네별 안내';
+    if (isSchool && typeof SCHOOLS_FULL !== 'undefined') {
+      var sibs = [];
+      for (var j = 0; j < SCHOOLS_FULL.length; j++) {
+        var sc = SCHOOLS_FULL[j];
+        if (sc[2] === region && sc[0] !== name) sibs.push(sc);
+      }
+      if (sibs.length) {
+        content += '<p>' + esc(dongLabel) + '에서 스터디브릿지가 관리 중인 다른 학교입니다.</p>';
+        content += '<div class="sib-pills">' + sibs.slice(0, 12).map(function(sc){
+          var href = 'school.html?n=' + encodeURIComponent(sc[0]) + '&l=' + encodeURIComponent(sc[1]) + '&r=' + encodeURIComponent(sc[2]);
+          return '<a class="sib-pill" href="' + href + '">' + esc(sc[0]) + '</a>';
+        }).join('') + '</div>';
+      } else {
+        content += '<p>' + esc(dongLabel) + ' 학생을 위한 1:1 방문·화상 과외를 연결해 드립니다.</p>';
+      }
+    } else {
+      content += '<p>' + esc(dongLabel) + '에 거주 중이시라면, ' + esc(place) + ' 전체를 관리하는 스터디브릿지가 가장 가까운 선생님을 연결해 드립니다. 방문 과외와 화상 과외 중 편한 방식을 선택하실 수 있습니다.</p>';
+    }
+  }
+
+  document.getElementById('pageTitle').textContent = pageTitle + ' | 스터디브릿지';
+  document.getElementById('metaDesc').setAttribute('content', pageTitle + ' 안내. 1:1 방문·화상 과외, 무료 상담 후 당일 연결.');
+
+  var html = '';
+  html += '<section class="hero"><div class="wr">';
+  html += '<div class="ey">' + eyebrow + '</div>';
+  html += '<h1>' + esc(pageTitle) + '</h1>';
+  html += '<p>' + esc(areaLabel) + '</p>';
+  html += '</div></section>';
+
+  html += '<div class="bs"><div class="wr">';
+  html += '<nav class="bc"><a href="index.html">홈</a><span>›</span>';
+  if (back) html += '<a href="' + esc(back) + '">' + esc(place) + '</a><span>›</span>';
+  else html += esc(place) + '<span>›</span>';
+  html += esc(pageTitle.replace(place, '').trim() || pageTitle) + '</nav>';
+  html += content;
+  html += ctaBlock();
+  if (back) html += '<p class="rl"><a href="' + esc(back) + '">← 이전 페이지로 돌아가기</a></p>';
+  html += '</div></div>';
+
+  body.innerHTML = html;
+})();
+</script>
+</body></html>
