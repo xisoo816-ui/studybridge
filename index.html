@@ -310,8 +310,10 @@ select:focus-visible, textarea:focus-visible{
 .nav__links{
   display:flex;
   align-items:center;
+  justify-content:center;
   gap:30px;
-  margin-left:48px;
+  flex:1;
+  margin:0 32px;
 }
 .nav__link{
   font-size:15px;
@@ -319,7 +321,7 @@ select:focus-visible, textarea:focus-visible{
   color:var(--color-ink);
 }
 .nav__link:hover{ color:var(--color-signal); }
-.nav__cta{ display:flex; align-items:center; gap:14px; margin-left:auto; }
+.nav__cta{ display:flex; align-items:center; gap:14px; }
 .nav__toggle{
   display:none;
   width:40px;height:40px;
