@@ -2,13 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- 메인 페이지 -->
   <url><loc>https://studybridge.kr/</loc><lastmod>2026-08-31</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://studybridge.kr/news.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://studybridge.kr/news.html</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://studybridge.kr/gsd.html</loc><lastmod>2026-07-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://studybridge.kr/schools.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
   <url><loc>https://studybridge.kr/reviews.html</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://studybridge.kr/teachers.html</loc><lastmod>2026-08-25</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 
   <!-- 주제별 글 -->
+  <url><loc>https://studybridge.kr/gyogwaseo-gidan-naesin.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://studybridge.kr/sahoe-hanguksa-naesin.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://studybridge.kr/apateu-geuncheo-gwawae.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://studybridge.kr/jeongwamok-gwanri-gwawae.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://studybridge.kr/jaesu-bidaemyeon.html</loc><lastmod>2026-07-25</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://studybridge.kr/chodeung-gwawae-biyong.html</loc><lastmod>2026-07-25</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://studybridge.kr/nonseul-hwasang.html</loc><lastmod>2026-07-25</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
@@ -76,4 +80,9 @@
   <url><loc>https://studybridge.kr/chuncheon.html</loc><lastmod>2026-10-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://studybridge.kr/geoje.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://studybridge.kr/mokpo.html</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://studybridge.kr/gangneung.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://studybridge.kr/gunsan.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://studybridge.kr/tongyeong.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://studybridge.kr/asan.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://studybridge.kr/gyeongsan.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
